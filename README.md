@@ -16,6 +16,7 @@ List of all the use cases which can be solved via ChatGPT
 - [Creating a budgeting sheet](https://cookup.ai/u/creating-a-budgeting-sheet-yju1gqxq/)
 - [Help in Homework](https://cookup.ai/u/help-in-homework-rhioy4sk/)
 - [List of motivational posters for home](https://cookup.ai/u/list-of-motivational-posters-for-home-jbpsawjy/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Suggest recommendations based on movie](https://cookup.ai/u/suggest-recommendations-based-on-movie-udgj8bff/)
 - [Suggest venues for events](https://cookup.ai/u/suggest-venues-for-events-sudfsevi/)
 
